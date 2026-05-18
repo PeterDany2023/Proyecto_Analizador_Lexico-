@@ -1,3 +1,0 @@
-publico entero suma(entero a, entero b){
-retornar a+b;
-}

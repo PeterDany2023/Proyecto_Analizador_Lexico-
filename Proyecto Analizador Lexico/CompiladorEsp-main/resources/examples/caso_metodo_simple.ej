@@ -1,3 +1,0 @@
-publico vacio saludar(){
-imprimir("Hola");
-}
